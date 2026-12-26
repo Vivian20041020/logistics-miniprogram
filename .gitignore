@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+miniprogram_npm/
+
+# Build output
+dist/
+build/
+
+# Logs
+*.log
+logs/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+secret.*
+
+# WeChat DevTools
+.project
+.temp/
+.cache/
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
